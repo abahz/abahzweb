@@ -28,3 +28,8 @@
   to = "https://github.com/abahz/deskApp/releases/latest/download/Abahz.msi"
   status = 302
   force = true
+
+# API de mise à jour de l'application Desktop (GET /api/desktop/latest), lue par l'appli Windows.
+# Netlify regroupe lui-même les fonctions : toujours aucune étape de build.
+[functions]
+  directory = "netlify/functions"
